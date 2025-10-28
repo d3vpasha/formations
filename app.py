@@ -12,4 +12,6 @@ def greet():
     return render_template('greet.html', name=name)
 
 if __name__ == '__main__':
+    # NOTE: debug=True is for development only
+    # For production, use a proper WSGI server like Gunicorn with debug=False
     app.run(debug=True)
